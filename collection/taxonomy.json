@@ -1,0 +1,314 @@
+{
+  "as_of": "2027-01-01",
+  "snapshot": {
+    "file": "papers/index.tsv",
+    "sha256": "a4c717a89f810c98f668960b0dede9d8d3fb260777aba21d9ceb28abb12cd8fe"
+  },
+  "topics": [
+    {
+      "slug": "classroom-interaction",
+      "name": "Classroom understanding",
+      "group": "Observe learning",
+      "definition": "Classroom discourse, behavior and teaching practice.",
+      "aliases": [
+        "Classroom",
+        "Classroom learning and teaching"
+      ],
+      "badge": "Classroom"
+    },
+    {
+      "slug": "learner-attention",
+      "name": "Learner attention and engagement",
+      "group": "Observe learning",
+      "definition": "Gaze, engagement, affect and participation.",
+      "aliases": [
+        "engagement",
+        "mind wandering"
+      ],
+      "badge": "Attention"
+    },
+    {
+      "slug": "student-work",
+      "name": "Student work understanding",
+      "group": "Observe learning",
+      "definition": "Handwriting, drawings, diagrams and the reasoning they show.",
+      "aliases": [
+        "Student work"
+      ],
+      "badge": "Student work"
+    },
+    {
+      "slug": "embodied-skills",
+      "name": "Embodied and procedural skills",
+      "group": "Observe learning",
+      "definition": "Sports, surgery, exercise and other procedural practice.",
+      "aliases": [
+        "Skills"
+      ],
+      "badge": "Skills"
+    },
+    {
+      "slug": "assessment",
+      "name": "Assessment and grading",
+      "group": "Assess and support",
+      "definition": "Scoring and diagnosing learner work, and evaluating teaching.",
+      "aliases": [
+        "Assessment"
+      ],
+      "badge": "Assessment"
+    },
+    {
+      "slug": "tutoring",
+      "name": "Tutoring and feedback",
+      "group": "Assess and support",
+      "definition": "Hints, interactive feedback and tutoring agents.",
+      "aliases": [
+        "Feedback",
+        "Feedback and interaction"
+      ],
+      "badge": "Tutoring"
+    },
+    {
+      "slug": "teacher-support",
+      "name": "Teacher support and professional learning",
+      "group": "Assess and support",
+      "definition": "Teacher reflection, professional learning and instructional decisions.",
+      "aliases": [],
+      "badge": "Teacher support"
+    },
+    {
+      "slug": "content-understanding",
+      "name": "Educational content understanding",
+      "group": "Create and access materials",
+      "definition": "Charts, textbooks, diagrams and lecture video.",
+      "aliases": [
+        "Understanding",
+        "Educational content"
+      ],
+      "badge": "Content"
+    },
+    {
+      "slug": "content-generation",
+      "name": "Educational content generation",
+      "group": "Create and access materials",
+      "definition": "Illustrations, simulations and instructional video.",
+      "aliases": [
+        "Generation"
+      ],
+      "badge": "Generation"
+    },
+    {
+      "slug": "accessibility",
+      "name": "Accessibility and inclusive learning",
+      "group": "Create and access materials",
+      "definition": "Inclusive representations, assistive tools and accommodations.",
+      "aliases": [
+        "Accessibility"
+      ],
+      "badge": "Accessibility"
+    },
+    {
+      "slug": "immersive-learning",
+      "name": "Immersive and informal learning",
+      "group": "Extend learning environments",
+      "definition": "AR, VR, robotics, museums and learning outside class.",
+      "aliases": [
+        "Informal",
+        "Informal learning"
+      ],
+      "badge": "Immersive"
+    },
+    {
+      "slug": "teaching-vision",
+      "name": "Teaching computer vision and AI",
+      "group": "Extend learning environments",
+      "definition": "Helping students learn about vision and AI.",
+      "aliases": [
+        "AI literacy"
+      ],
+      "badge": "Teaching AI"
+    },
+    {
+      "slug": "governance",
+      "name": "Responsible and equitable vision",
+      "group": "Extend learning environments",
+      "definition": "Privacy, fairness, surveillance and institutional decisions.",
+      "aliases": [
+        "Administration",
+        "Governance"
+      ],
+      "badge": "Responsible use"
+    },
+    {
+      "slug": "overview",
+      "name": "Field overviews",
+      "group": "Read across topics",
+      "definition": "Surveys and perspectives that span several topics.",
+      "aliases": [],
+      "badge": "Overview"
+    }
+  ],
+  "enabling": {
+    "slug": "enabling",
+    "badge": "Enabling",
+    "name": "Foundational models and enabling benchmarks",
+    "definition": "General computer vision work with a possible use in education research. Listing a paper here does not mean it was tested with learners or teachers."
+  },
+  "areas": [
+    "Visual perception",
+    "Visual reasoning",
+    "Document understanding",
+    "Diagrams and charts",
+    "Mathematical reasoning",
+    "Video understanding",
+    "Multimodal generation",
+    "Embodied perception and robotics"
+  ],
+  "fallback": {
+    "slug": "review",
+    "name": "Other / routing review",
+    "definition": "Survey papers whose survey labels fit more than one topic. An editor still has to choose.",
+    "badge": "Topic not set"
+  },
+  "routing": [
+    {
+      "context": "Classroom learning and teaching",
+      "function": "Perception",
+      "primary": "classroom-interaction",
+      "secondary": []
+    },
+    {
+      "context": "Student work",
+      "function": "Perception",
+      "primary": "student-work",
+      "secondary": []
+    },
+    {
+      "context": "Student work",
+      "function": "Interpretation",
+      "primary": "student-work",
+      "secondary": []
+    },
+    {
+      "context": "Student work",
+      "function": "Assessment",
+      "primary": "student-work",
+      "secondary": [
+        "assessment"
+      ]
+    },
+    {
+      "context": "Student work",
+      "function": "Feedback and interaction",
+      "primary": "student-work",
+      "secondary": [
+        "tutoring"
+      ]
+    },
+    {
+      "context": "Embodied and procedural skills",
+      "function": "Perception",
+      "primary": "embodied-skills",
+      "secondary": []
+    },
+    {
+      "context": "Embodied and procedural skills",
+      "function": "Interpretation",
+      "primary": "embodied-skills",
+      "secondary": []
+    },
+    {
+      "context": "Embodied and procedural skills",
+      "function": "Assessment",
+      "primary": "embodied-skills",
+      "secondary": [
+        "assessment"
+      ]
+    },
+    {
+      "context": "Embodied and procedural skills",
+      "function": "Feedback and interaction",
+      "primary": "embodied-skills",
+      "secondary": [
+        "tutoring"
+      ]
+    },
+    {
+      "context": "Accessibility and inclusive learning",
+      "function": "*",
+      "primary": "accessibility",
+      "secondary": []
+    },
+    {
+      "context": "Informal learning",
+      "function": "*",
+      "primary": "immersive-learning",
+      "secondary": []
+    },
+    {
+      "context": "Educational administration, safety, and governance",
+      "function": "*",
+      "primary": "governance",
+      "secondary": []
+    },
+    {
+      "context": "Educational content",
+      "function": "Content understanding",
+      "primary": "content-understanding",
+      "secondary": []
+    },
+    {
+      "context": "Educational content",
+      "function": "Content generation",
+      "primary": "content-generation",
+      "secondary": []
+    },
+    {
+      "context": "Educational content",
+      "function": "Feedback and interaction",
+      "primary": "tutoring",
+      "secondary": []
+    }
+  ],
+  "kinds": {
+    "dataset": "Dataset",
+    "benchmark": "Benchmark",
+    "tool": "Tool",
+    "guide": "Guide",
+    "survey": "Survey"
+  },
+  "scopes": {
+    "education": "Education-directed",
+    "enabling": "Enabling technical resource"
+  },
+  "evidence": {
+    "C": "Capability",
+    "V": "Validity",
+    "L": "Learning"
+  },
+  "tests": {
+    "C": [
+      "Recognition",
+      "Prediction",
+      "Generation"
+    ],
+    "V": [
+      "Independent measure",
+      "Group differences",
+      "Irrelevant influences",
+      "Expert judgment",
+      "Known groups"
+    ],
+    "L": [
+      "Immediate test",
+      "Delayed test",
+      "Visual function isolated",
+      "Complete system"
+    ]
+  },
+  "assistance": {
+    "stated": "Unassisted, explicitly stated",
+    "procedure": "Unassisted, indicated by procedure",
+    "unclear": "Unclear"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "weekly_budget": 15,
+  "page_size": {"arxiv": 100, "crossref": 40, "openalex": 50},
+  "max_pages": {"arxiv": 2, "crossref": 1, "openalex": 1},
+  "gap_seconds": {"arxiv": 3.1, "crossref": 1, "openalex": 1},
+  "packs": [
+    {"id": "student-work", "topic": "student-work", "education": ["student work", "student drawing", "student solution", "homework", "student response", "student handwriting"], "visual": ["handwritten", "drawing", "diagram", "sketch", "handwriting", "image"]},
+    {"id": "classroom", "topic": "classroom-interaction", "education": ["classroom", "teaching observation", "student engagement", "teaching practice"], "visual": ["video", "gaze", "pose", "facial", "computer vision", "action recognition"]},
+    {"id": "tutoring", "topic": "tutoring", "education": ["tutor", "tutoring", "hint", "intelligent tutoring system"], "visual": ["image", "visual", "geometry", "multimodal", "diagram", "sketch"]},
+    {"id": "assessment", "topic": "assessment", "education": ["automated grading", "rubric", "formative assessment", "exam grading"], "visual": ["handwritten", "image", "vision-language", "visual", "multimodal"]},
+    {"id": "content", "topic": "content-understanding", "education": ["lecture", "textbook", "educational video", "instructional video"], "visual": ["slide", "chart", "video", "figure", "diagram", "animation"]},
+    {"id": "skills", "topic": "embodied-skills", "education": ["skill assessment", "coaching", "surgical training", "physical education", "motor learning"], "visual": ["video", "motion", "pose", "egocentric"]},
+    {"id": "accessibility", "topic": "accessibility", "education": ["accessible", "blind", "low vision", "tactile", "sign language learning"], "visual": ["graphic", "chart", "diagram", "image description", "sign recognition"]},
+    {"id": "teaching-vision", "topic": "teaching-vision", "education": ["AI literacy", "K-12", "AI education"], "visual": ["computer vision", "image classification", "generative image", "object detection"]}
+  ],
+  "education": ["student", "learner", "tutor", "tutoring", "teacher", "lecture", "textbook", "grading", "homework", "exam", "classroom", "education", "educational", "teaching", "instructor", "school", "course", "trainee", "coaching", "athlete", "blind", "low vision", "visually impaired", "accessibility"],
+  "signals": ["computer vision", "vision-language", "vision language", "multimodal", "machine learning", "deep learning", "neural network", "transformer", "large language model", "LLM", "MLLM", "VLM", "AI", "artificial intelligence", "automated", "automatic", "recognition", "detection", "generative", "tracking", "segmentation", "frontier model", "foundation model"],
+  "enabling": ["diagram understanding", "chart understanding", "handwriting recognition", "handwritten mathematical expression", "visual math", "action quality assessment", "scientific figure"],
+  "noise": ["student-teacher", "teacher-student", "student–teacher", "teacher–student", "teacher model", "student model", "student network", "knowledge distillation", "self-distillation", "curriculum learning", "mean teacher", "distillation", "distilling", "reward model", "robot manipulation"]
+}

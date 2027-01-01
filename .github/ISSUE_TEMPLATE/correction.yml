@@ -1,0 +1,16 @@
+name: Report a correction
+description: Fix a link, title, topic or evidence tag
+title: "[Correction] "
+body:
+  - type: input
+    id: entry
+    attributes: {label: "Which entry?"}
+    validations: {required: true}
+  - type: textarea
+    id: change
+    attributes: {label: "What should change?"}
+    validations: {required: true}
+  - type: input
+    id: source
+    attributes: {label: Public source, description: "A link that supports the change. For an evidence tag, add the section or table."}
+    validations: {required: true}

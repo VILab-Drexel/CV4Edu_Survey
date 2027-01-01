@@ -1,0 +1,84 @@
+{
+ "message": {
+  "total-results": 4,
+  "items": [
+   {
+    "DOI": "10.9999/fixture.5",
+    "title": [
+     "Fixture: A Null Result for Visual Hints in Tutoring"
+    ],
+    "type": "journal-article",
+    "issued": {
+     "date-parts": [
+      [
+       2026,
+       12
+      ]
+     ]
+    },
+    "container-title": [
+     "Fixture Journal"
+    ]
+   },
+   {
+    "DOI": "10.9999/Fixture.6",
+    "title": [
+     "Fixture: A Flipped Classroom with Video"
+    ],
+    "type": "journal-article",
+    "issued": {
+     "date-parts": [
+      [
+       2026,
+       12
+      ]
+     ]
+    }
+   },
+   {
+    "DOI": "10.9999/fixture.7",
+    "title": [
+     "Fixture: Retracted Classroom Video Recognition"
+    ],
+    "type": "journal-article",
+    "issued": {
+     "date-parts": [
+      [
+       2026,
+       12
+      ]
+     ]
+    },
+    "updated-by": [
+     {
+      "type": "retraction",
+      "DOI": "10.9999/x"
+     }
+    ]
+   },
+   {
+    "DOI": "10.9999/fixture.8",
+    "title": [
+     "Fixture: Proceedings Version of a Listed Preprint about Classroom Video"
+    ],
+    "type": "journal-article",
+    "issued": {
+     "date-parts": [
+      [
+       2026,
+       12
+      ]
+     ]
+    },
+    "relation": {
+     "has-preprint": [
+      {
+       "id-type": "doi",
+       "id": "10.48550/arXiv.2605.30673"
+      }
+     ]
+    }
+   }
+  ]
+ }
+}

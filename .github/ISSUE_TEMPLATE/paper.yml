@@ -1,0 +1,25 @@
+name: Suggest a paper or resource
+description: Recommend a paper, dataset, benchmark, tool or guide
+title: "[Suggest] "
+body:
+  - type: input
+    id: title
+    attributes: {label: Title}
+    validations: {required: true}
+  - type: input
+    id: link
+    attributes: {label: Link, description: "DOI, arXiv page or official site. Public links only."}
+    validations: {required: true}
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is it?
+      options: [Paper, Dataset, Benchmark, Tool, Guide or standard, Survey]
+    validations: {required: true}
+  - type: textarea
+    id: why
+    attributes: {label: "Why does it belong here?", description: "In one or two sentences, say what vision contributes and which teaching or learning problem it concerns."}
+    validations: {required: true}
+  - type: textarea
+    id: more
+    attributes: {label: "Anything else?", description: "Earlier versions, code or data links, or what the study tested and where the paper says so."}

@@ -1,0 +1,240 @@
+id	entity	title	short_name	url	year	venue	first_public_date	added_at	status	kinds	scope	area	primary_topic	secondary_topics	methods	modalities	why	aliases	code_url	data_url	project_url	verified_source
+arxiv:1609.01885										dataset			learner-attention							https://people.iith.ac.in/vineethnb/resources/daisee/index.html		
+arxiv:2304.02488					2023					dataset	education								https://github.com/Whiffe/SCB-dataset			https://arxiv.org/abs/2304.02488
+arxiv:2309.13317											education											
+arxiv:2310.16267		Student Classroom Behavior Detection based on Spatio-Temporal Network and Multi-Model Fusion								dataset	education									https://github.com/Whiffe/SCB-dataset		https://arxiv.org/abs/2310.16267
+arxiv:2311.10343													learner-attention									
+arxiv:2409.16923											education											
+arxiv:2410.12337										dataset	education									https://ivipclab.github.io/publication_ARIC/ARIC		
+arxiv:2504.00843		Benchmarking Large Language Models for Diagnosing Students' Cognitive Skills from Handwritten Math Work	MathCog		2025		2025-04-01			dataset; benchmark												https://arxiv.org/abs/2504.00843
+arxiv:2506.01676										benchmark	enabling										https://github.com/lichongod/K12Vista	
+arxiv:2506.11774										dataset												
+arxiv:2507.01431											education											
+arxiv:2507.01590													learner-attention	classroom-interaction								
+arxiv:2507.03056											education											
+arxiv:2507.14306		Manimator: Transforming Research Papers into Visual Explanations																				https://arxiv.org/abs/2507.14306
+arxiv:2507.23470											education											
+arxiv:2508.07501										dataset												
+arxiv:2509.18020											education		teacher-support	classroom-interaction								
+arxiv:2510.05162											education											
+arxiv:2510.18016											education		learner-attention									
+arxiv:2511.18714											education											
+arxiv:2512.21796											education											
+arxiv:2601.06394											education		learner-attention	classroom-interaction								
+arxiv:2601.06944										benchmark										https://github.com/yuhangsu82/SketchJudge		
+arxiv:2602.09904											education		learner-attention									
+arxiv:2603.25163										dataset												
+arxiv:2604.05005										benchmark	education											
+arxiv:2604.05266											education											
+arxiv:2605.20211											education		learner-attention									
+arxiv:2605.30673										benchmark	education											
+arxiv:2605.31212			E2V-Bench							benchmark												
+arxiv:2606.11477										benchmark	education											
+arxiv:2609.04550										benchmark	education								https://github.com/ajfranck/VISTA			
+doi:10.1001/jamapediatrics.2019.0285											education											
+doi:10.1002/cae.70096											education											
+doi:10.1002/tea.21773											education											
+doi:10.1007/978-3-031-26316-3_12					2022	ACCV																https://doi.org/10.1007/978-3-031-26316-3_12
+doi:10.1007/978-3-031-64302-6_5											education		classroom-interaction	teacher-support; assessment								
+doi:10.1007/978-3-031-71533-4_26					2024	SAB					education		classroom-interaction									https://doi.org/10.1007/978-3-031-71533-4_26
+doi:10.1007/978-3-031-72661-3_21					2024	ECCV					enabling											https://doi.org/10.1007/978-3-031-72661-3_21
+doi:10.1007/978-3-031-73036-8_9					2024	ECCV					enabling											https://doi.org/10.1007/978-3-031-73036-8_9
+doi:10.1007/978-3-031-73242-3_10					2024	ECCV				benchmark	enabling											https://doi.org/10.1007/978-3-031-73242-3_10
+doi:10.1007/978-3-031-78201-5_21					2024	ICPR					education		learner-attention									https://doi.org/10.1007/978-3-031-78201-5_21
+doi:10.1007/978-3-031-98459-4_24											education											
+doi:10.1007/978-3-032-08970-0_3					2025	HAIC					education											https://doi.org/10.1007/978-3-032-08970-0_3
+doi:10.1007/978-3-032-09562-6_5										dataset	education											
+doi:10.1007/978-3-032-29744-0_17					2026	AIED					education		classroom-interaction	learner-attention								https://doi.org/10.1007/978-3-032-29744-0_17
+doi:10.1007/978-3-032-29755-6_28			SciIBI		2026	AIED				benchmark	education		classroom-interaction									https://doi.org/10.1007/978-3-032-29755-6_28
+doi:10.1007/978-3-032-29755-6_33					2026	AIED					education											https://doi.org/10.1007/978-3-032-29755-6_33
+doi:10.1007/978-3-032-29755-6_51					2026	AIED					education											https://doi.org/10.1007/978-3-032-29755-6_51
+doi:10.1007/978-3-032-29763-1_33					2026	AIED					education											https://doi.org/10.1007/978-3-032-29763-1_33
+doi:10.1007/978-3-032-36036-6_29					2026	ICICT					education		learner-attention	classroom-interaction								https://doi.org/10.1007/978-3-032-36036-6_29
+doi:10.1007/978-3-032-36846-1_32										benchmark	enabling											
+doi:10.1007/978-3-319-46493-0_15			AI2D							dataset	enabling											
+doi:10.1007/978-981-96-0055-7_21					2024	APWeb-WAIM Workshops							learner-attention									https://doi.org/10.1007/978-981-96-0055-7_21
+doi:10.1007/s00500-023-08696-7											education											
+doi:10.1007/s00521-020-05587-y										dataset	education											
+doi:10.1007/s10209-023-01017-7											education											
+doi:10.1007/s10489-020-02139-8													learner-attention									
+doi:10.1007/s10639-026-13911-7											education											
+doi:10.1007/s10956-025-10262-9											education											
+doi:10.1007/s11042-022-14283-z													learner-attention									
+doi:10.1007/s11042-026-21884-5											education		learner-attention									
+doi:10.1007/s11257-019-09228-5											education		learner-attention									
+doi:10.1007/s11257-021-09290-y													classroom-interaction									
+doi:10.1007/s11263-025-02559-4										dataset	enabling											
+doi:10.1007/s11423-025-10452-7											education											
+doi:10.1007/s11548-022-02642-y											enabling											
+doi:10.1007/s11548-024-03093-3										dataset	education											
+doi:10.1016/j.caeai.2023.100174													classroom-interaction	teacher-support								
+doi:10.1016/j.compedu.2026.105743											education											
+doi:10.1016/j.cviu.2025.104338											enabling											
+doi:10.1016/j.cviu.2026.104749											enabling											
+doi:10.1016/j.eswa.2025.129501													classroom-interaction	teacher-support; assessment								
+doi:10.1016/j.future.2020.02.075										dataset	education		learner-attention	classroom-interaction								
+doi:10.1016/j.ijhcs.2025.103525											education											
+doi:10.1016/j.mfglet.2024.09.189											education											
+doi:10.1016/j.micpro.2022.104651											enabling											
+doi:10.1016/j.patcog.2017.06.017											enabling											
+doi:10.1016/j.procs.2025.04.561											education											
+doi:10.1038/s41597-025-04987-w			OUC-CGE							dataset			learner-attention	classroom-interaction								
+doi:10.1038/s41597-025-05426-6			MM-TBA							dataset	education											
+doi:10.1038/s41597-025-05894-w										dataset												
+doi:10.1038/s41598-025-96336-5										dataset	education											
+doi:10.1049/iet-cvi.2018.5281										dataset	education		learner-attention									
+doi:10.1080/10447318.2025.2475991													tutoring									
+doi:10.1080/10494820.2021.1981396											education											
+doi:10.1080/10508406.2022.2032071											education											
+doi:10.1080/24725579.2026.2651352											education											
+doi:10.1103/physrevphyseducres.20.020144											education											
+doi:10.1108/dta-09-2021-0236											education		learner-attention	classroom-interaction								
+doi:10.1109/access.2023.3269027											enabling											
+doi:10.1109/cai59869.2024.00223											education											
+doi:10.1109/crv52889.2021.00028											education		learner-attention									
+doi:10.1109/cvpr.2017.571			TQA							dataset	enabling											
+doi:10.1109/cvpr.2018.00634											enabling											
+doi:10.1109/cvpr.2019.00039										dataset	enabling											
+doi:10.1109/cvpr.2019.00805										dataset	enabling											
+doi:10.1109/cvpr42600.2020.00986											enabling											
+doi:10.1109/cvpr46437.2021.00940											enabling											
+doi:10.1109/cvpr46437.2021.00979			Fit3D							dataset												
+doi:10.1109/cvpr52688.2022.00296										dataset	enabling									https://github.com/xujinglin/FineDiving		
+doi:10.1109/cvpr52688.2022.02042										dataset	enabling											
+doi:10.1109/cvpr52729.2023.00238										dataset	enabling									https://github.com/shiyi-zh0408/LOGO		
+doi:10.1109/cvpr52733.2024.00913										benchmark	enabling											
+doi:10.1109/cvpr52733.2024.01386										dataset	enabling									https://github.com/PKU-ICST-MIPL/FineParser_CVPR2024		
+doi:10.1109/cvpr52733.2024.01744											enabling											
+doi:10.1109/cvpr52733.2024.01749											enabling											
+doi:10.1109/cvpr52733.2024.01765			EgoPER							dataset	enabling									https://github.com/robert80203/EgoPER_official		
+doi:10.1109/cvpr52733.2024.01834										dataset; benchmark												
+doi:10.1109/cvpr52733.2024.02084										dataset										https://github.com/OpenGVLab/EgoExoLearn		
+doi:10.1109/cvprw56347.2022.00228													learner-attention									
+doi:10.1109/cvprw63382.2024.00068										dataset			learner-attention	classroom-interaction								
+doi:10.1109/cvprw63382.2024.00466										dataset	education		learner-attention									
+doi:10.1109/cvprw63382.2024.00475													learner-attention									
+doi:10.1109/dicta.2018.8615851										dataset	education		learner-attention									
+doi:10.1109/iccv48922.2021.00782											enabling											
+doi:10.1109/iccv51070.2023.00929			ATA							dataset	enabling											
+doi:10.1109/iccv51070.2023.01838										dataset; benchmark												
+doi:10.1109/iccv51070.2023.01854										dataset										https://holoassist.github.io/		
+doi:10.1109/iccvw54120.2021.00405										dataset			learner-attention									
+doi:10.1109/iccvw69036.2025.00642										benchmark	enabling											
+doi:10.1109/icfhr2020.2020.00047										dataset	enabling											
+doi:10.1109/icfhr2020.2020.00054										dataset												
+doi:10.1109/icme57554.2024.10687642										dataset			classroom-interaction	teacher-support						https://github.com/cai-KU/TBU		
+doi:10.1109/mmsp53017.2021.9733638										dataset										https://github.com/ParitoshParmar/Piano-Skills-Assessment		
+doi:10.1109/smc58881.2025.11342771										dataset											https://tactilenet.github.io/	
+doi:10.1109/taffc.2021.3127692											education		learner-attention	classroom-interaction								
+doi:10.1109/tcds.2024.3349705											education											
+doi:10.1109/tcss.2025.3595170											education											
+doi:10.1109/tim.2023.3296124										dataset										https://github.com/icedle/CBPH-Net		
+doi:10.1109/tmm.2017.2656064											education											
+doi:10.1109/tmm.2025.3590899			SAV							dataset	education									https://github.com/Ritatanz/SAV		
+doi:10.1109/wacv.2019.00161										dataset	enabling											
+doi:10.1109/wacv48630.2021.00089										dataset	enabling											
+doi:10.1109/wacv57701.2024.00431										dataset; benchmark	enabling									https://github.com/TimSchoonbeek/IndustReal		
+doi:10.1109/wacv61042.2026.00471										dataset; benchmark										https://fpv-iplab.github.io/ProSkill/		
+doi:10.1109/wacv61042.2026.00658											education		classroom-interaction	teacher-support								
+doi:10.1109/wacv61042.2026.00838										benchmark										https://github.com/meghamariamkm/PhyEduVideo		
+doi:10.1111/2041-210x.13611											enabling											
+doi:10.1111/exsy.12839											education		learner-attention	classroom-interaction								
+doi:10.1117/12.3093974					2025	ICMV					enabling											https://doi.org/10.1117/12.3093974
+doi:10.1117/12.3100049					2025	CVML																https://doi.org/10.1117/12.3100049
+doi:10.1145/2678025.2701397											education		learner-attention									
+doi:10.1145/3242969.3264982													learner-attention									
+doi:10.1145/3242969.3264993										benchmark			learner-attention									
+doi:10.1145/3313831.3376252											education											
+doi:10.1145/3351229											education		classroom-interaction	teacher-support								
+doi:10.1145/3382507.3418890											education											
+doi:10.1145/3411764.3445269											education		tutoring	learner-attention								
+doi:10.1145/3411764.3445711													classroom-interaction	learner-attention								
+doi:10.1145/3474085.3475438										dataset	enabling									https://github.com/Shunli-Wang/TSA-Net		
+doi:10.1145/3503252.3531307											education		learner-attention									
+doi:10.1145/3506860.3506865													classroom-interaction									
+doi:10.1145/3577190.3614164			EngageNet							dataset			learner-attention								https://github.com/engagenet/engagenet_baselines	
+doi:10.1145/3643834.3661581											education											
+doi:10.1145/3663547.3746349											education											
+doi:10.1145/3663548.3688502											education											
+doi:10.1145/3678957.3685710													learner-attention									
+doi:10.1145/3706598.3713274										dataset	education										https://artmentor.github.io/	
+doi:10.1145/3706599.3719790											education											
+doi:10.1145/3716553.3750795													classroom-interaction									
+doi:10.1145/3746027.3758221										dataset	education									https://github.com/ZMH-SDUST/PhysLab		
+doi:10.1145/3770855.3818323											education											
+doi:10.1177/00131644221098021											education											
+doi:10.1177/0306419020947688											education											
+doi:10.1186/s13640-017-0228-8											education		learner-attention	classroom-interaction								
+doi:10.1186/s40561-024-00335-4											education		teacher-support	classroom-interaction; assessment								
+doi:10.1371/journal.pone.0236939										dataset												
+doi:10.1609/aaai.v32i1.11384											education											
+doi:10.1609/aaai.v34i01.5410											education											
+doi:10.1609/aaai.v40i34.40134										benchmark	enabling											
+doi:10.1609/aaai.v40i8.37601										dataset												
+doi:10.18653/2026.emnlp-main.1096											education											
+doi:10.18653/2026.emnlp-main.1245										benchmark	education		tutoring									
+doi:10.18653/2026.emnlp-main.2203										benchmark	education											
+doi:10.18653/2026.emnlp-main.2417										benchmark												
+doi:10.18653/2026.emnlp-main.2542											enabling											
+doi:10.18653/v1/2021.acl-long.528			Geometry3K							dataset; benchmark										https://lupantech.github.io/inter-gps		
+doi:10.18653/v1/2022.findings-acl.177										benchmark												
+doi:10.18653/v1/2024.acl-long.420										benchmark	enabling											
+doi:10.18653/v1/2024.acl-long.489										dataset												
+doi:10.18653/v1/2025.acl-industry.7											education											
+doi:10.18653/v1/2025.acl-long.1338										dataset												
+doi:10.18653/v1/2025.acl-long.332			TheoremExplainBench							benchmark												
+doi:10.18653/v1/2025.acl-long.720			FERMAT							benchmark												
+doi:10.18653/v1/2025.emnlp-main.1760										dataset	education											
+doi:10.18653/v1/2025.findings-acl.329										benchmark	education											
+doi:10.18653/v1/2025.mathnlp-main.6										benchmark	education								https://github.com/Karifannaa/Auto-check-EGE-math			
+doi:10.18653/v1/2025.naacl-long.352										dataset	education											
+doi:10.18653/v1/2026.acl-industry.7											education											
+doi:10.18653/v1/2026.acl-long.1068										benchmark												
+doi:10.18653/v1/2026.acl-long.1281										benchmark												
+doi:10.18653/v1/2026.alvr-main.10											education											
+doi:10.18653/v1/2026.bea-1.5											education											
+doi:10.18653/v1/2026.findings-acl.1217										benchmark	education											
+doi:10.18653/v1/2026.findings-acl.466										benchmark	education											
+doi:10.18653/v1/2026.findings-acl.614										benchmark			classroom-interaction	content-understanding							https://github.com/Shallcom/PedagogyBench	
+doi:10.18653/v1/2026.findings-acl.751										dataset	education											
+doi:10.19173/irrodl.v25i3.7815											education											
+doi:10.2196/37604											education											
+doi:10.24963/ijcai.2025/1150											education											
+doi:10.3389/feduc.2022.881449											education											
+doi:10.3389/feduc.2026.1948818											education											
+doi:10.3390/app14146153										dataset	education											
+doi:10.3390/app14188357											education											
+doi:10.3390/bdcc7010048											education		learner-attention	classroom-interaction								
+doi:10.3390/electronics14183713										dataset												
+doi:10.3390/s21175699										dataset	education											
+doi:10.3390/s22020621											education											
+doi:10.3390/s26206617											education		classroom-interaction	teacher-support; assessment								
+doi:10.3390/s26237545											education		classroom-interaction									
+doi:10.3390/systems11070372											education											
+doi:10.36922/ac026140017											education											
+doi:10.3758/s13428-022-02040-x													learner-attention									
+doi:10.3837/tiis.2022.02.008											education											
+doi:10.5220/0010399602790290											education											
+doi:10.52202/068431-0182			ScienceQA							dataset; benchmark	enabling						Introduces ScienceQA, multimodal science questions with lectures and explanations.	arxiv:2209.09513		https://scienceqa.github.io		https://arxiv.org/abs/2209.09513
+doi:10.52202/075280-0011										dataset												
+doi:10.52202/075280-0240										benchmark	enabling									https://github.com/DAMO-NLP-SG/M3Exam		
+doi:10.52202/075280-2930										dataset	enabling										https://iai-hrc.github.io/ha-vid	
+doi:10.52202/079017-1895											enabling											
+doi:10.52202/079017-2415			QEVD							dataset; benchmark												
+doi:10.52202/079017-4307										dataset; benchmark	enabling											
+doi:10.52202/085713-2774											education											
+doi:10.52202/085713-5359											enabling											
+doi:10.5281/zenodo.15870187											education		classroom-interaction	teacher-support								
+url:cmp.felk.cvut.cz/cvww2026/assets/pdfs/CVWW2026-45-final.pdf											education											
+url:cv4edu.github.io											education											
+url:cv4edu.github.io/posters/VLM_Engagement_Poster.pdf											education		learner-attention	classroom-interaction								
+url:datasets-benchmarks-proceedings.neurips.cc/paper_files/paper/2021/hash/d3d9446802a44259755d38e6d163e820-Abstract-round2.html										benchmark	enabling											
+url:icml2026-f2s-workshop.github.io/F2S_papers/poster/8_EduStory_A_Unified_Framework.pdf											education											
+url:neurips.cc/virtual/2026/poster/139470										dataset												
+url:openaccess.thecvf.com/content/CVPR2026/html/Wu_SkillSight_Efficient_First-Person_Skill_Assessment_with_Gaze_CVPR_2026_paper.html											enabling											
+url:openaccess.thecvf.com/content_cvpr_2018_workshops/w47/html/Sumer_Teachers_Perception_in_CVPR_2018_paper.html											education		classroom-interaction	teacher-support								
+url:proceedings.iclr.cc/paper_files/paper/2024/hash/663bce02a0050c4a11f1eb8a7f1429d3-Abstract-Conference.html										benchmark	enabling											
+url:proceedings.iclr.cc/paper_files/paper/2026/hash/65ccdfe02045fa0b823c5fa7ffd56b66-Abstract-Conference.html										benchmark	education											
+url:proceedings.mlr.press/v297/nasriddinov26a.html					2025	ML4H					education											https://proceedings.mlr.press/v297/nasriddinov26a.html
+url:solaresearch.org/wp-content/uploads/2025/02/LAK25_CompanionProceedings-Final.pdf											education											
+url:waica2026.worldaic.com.cn/program/accepted-paper-list-main-conference										benchmark	enabling											

@@ -1,0 +1,8 @@
+{
+  "picks": [
+    {"id": "arxiv:2605.30673", "why": "A benchmark for teaching observation. Check what unit of teaching each label describes."},
+    {"id": "doi:10.52202/079017-4307", "why": "Recordings of cooking procedures with errors. Useful for asking whether a system can find where a step went wrong."},
+    {"id": "doi:10.18653/v1/2026.acl-long.1068", "why": "A tutoring benchmark. Ask whether a coherent hint gives away too much of the solution."},
+    {"id": "doi:10.1016/j.isci.2026.117915", "why": "Compares complete basketball training systems and tests later performance, so vision is only one part of the difference."}
+  ]
+}

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CV4Edu · Explorer</title>
+<style>
+:root{color-scheme:light dark;--bg:#f4f7fa;--card:#fff;--ink:#112b41;--soft:#425c70;--line:#c3d1dc;--link:#0f4c7c;--focus:#b45309}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1a24;--card:#172633;--ink:#e6eef4;--soft:#a9bccb;--line:#365064;--link:#8ec8f5;--focus:#fbbf24}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+header{background:#10273c;color:#fff;padding:24px 0}.wrap{width:min(1180px,92%);margin:auto}header a{color:#9be6d2}h1{font-size:clamp(24px,4vw,36px);margin:0 0 4px;line-height:1.2}p{margin:4px 0}
+main{display:grid;grid-template-columns:270px 1fr;gap:28px;padding:22px 0 50px;align-items:start}
+@media(max-width:800px){main{display:block}}
+input[type=search]{width:100%;font:inherit;padding:10px;border:1px solid var(--soft);border-radius:8px;background:var(--card);color:inherit}
+form>label{font-weight:650;font-size:14px}details{border-bottom:1px solid var(--line);padding:4px 0}summary{cursor:pointer;font-weight:650;padding:8px 2px}
+fieldset{border:0;margin:0;padding:0 0 8px;max-height:280px;overflow:auto}legend{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+fieldset label{display:flex;gap:8px;padding:4px 2px;font-size:14px;line-height:1.35}fieldset label span:last-child{margin-left:auto;color:var(--soft)}
+button{font:inherit;border:1px solid var(--soft);background:var(--card);color:inherit;border-radius:8px;padding:8px 14px;cursor:pointer;margin:12px 8px 0 0}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px}a{color:var(--link)}
+ul{list-style:none;padding:0;margin:8px 0}li{border-top:1px solid var(--line);padding:14px 0}li>a:first-child{font-size:17px;font-weight:620;line-height:1.35;overflow-wrap:anywhere}
+.meta{color:var(--soft);font-size:14px}.b{display:inline-block;color:#fff;font-size:12px;font-weight:600;padding:2px 8px;border-radius:5px;margin:4px 6px 0 0}
+.topic{background:#154D80}.method{background:#674296}.resource{background:#006559}.scope{background:#805000}.evidence{background:#37485F}#count{font-weight:650}
+</style>
+<header><div class="wrap"><h1>CV4Edu explorer</h1><p>Search and filter papers, datasets and tools. <a href="https://github.com/VILab-Drexel/CV4Edu_Survey">Repository</a> · <a href="https://vilab-group.com/project/cv4edu/">Survey project</a></p></div></header>
+<main class="wrap"><form role="search" aria-label="Filter the collection"><label for="q">Search titles, short names and venues</label><input type="search" id="q" placeholder="Try gaze, sketch or diagram" autocomplete="off"><div id="facets"></div>
+<button type="reset">Clear all</button><button type="button" id="share">Copy link to this view</button><p id="shared" class="meta" role="status"></p></form>
+<section aria-label="Results"><p id="count" role="status"></p><p class="meta">Choices in one filter widen the list. Choices in different filters narrow it. Evidence tags name the type of evaluation, whatever it found.</p><ul id="list"></ul><noscript>This page needs JavaScript. The same entries are in the topic and year pages of the repository.</noscript></section></main>
+<script type="application/json" id="data">/*DATA*/</script>
+<script>
+const D=JSON.parse(document.getElementById('data').textContent),$=s=>document.querySelector(s),topic=Object.fromEntries(D.topics),NONE='unclassified';
+const facets=[
+ ['topic','Topic',D.topics,i=>i.p],
+ ['year','Year',[...new Set(D.items.map(i=>i.y||'undated'))].sort().reverse().map(y=>[y,y==='undated'?'Undated':y]),i=>[i.y||'undated']],
+ ['type','Type',[['paper','Paper'],...Object.entries(D.kinds)],i=>[...(i.r?[]:['paper']),...(i.k||[])]],
+ ['evidence','Evidence',[...Object.entries(D.evidence).map(([k,v])=>[k,k+' · '+v]),[NONE,'Evidence unclassified']],i=>i.e?Object.keys(i.e):i.r?[]:[NONE]],
+ ['test','Test',[...new Set(D.items.flatMap(i=>Object.values(i.e||{}).flat()))].sort().map(x=>[x,x]),i=>Object.values(i.e||{}).flat()],
+ ['assistance','Assessment assistance',[...Object.entries(D.assistance),['na','Not applicable (no learning test)']],i=>i.h?[i.h]:i.e?['na']:[],1],
+ ['area','Foundational area',[...new Set(D.items.flatMap(i=>i.g||[]))].map(x=>[x,x]),i=>i.g?[i.g]:[]],
+ ['scope','Source type',[...Object.entries(D.scopes),[NONE,'Not classified']],i=>[i.s||NONE]],
+ ['function','What vision does',D.functions.map((x,n)=>[String(n),x]),i=>i.f==null?[]:[String(i.f)]],
+ ['context','Survey context',D.contexts.map((x,n)=>[String(n),x]),i=>i.c==null?[]:[String(i.c)]],
+ ['source','Source',[['survey','In the survey'],['added','Added since']],i=>[i.c==null?'added':'survey']]];
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e},form=$('form'),boxes=[];
+for(const [key,name,options,get,keep] of facets){
+ const d=el('details'),s=el('summary',0,name),f=el('fieldset');f.append(el('legend',0,name));d.append(s,f);d.open=key==='topic'&&innerWidth>800;
+ for(const [value,label] of options){const n=D.items.filter(i=>get(i).includes(value)).length;if(!n&&!keep)continue;
+  const l=el('label'),b=el('input');b.type='checkbox';b.name=key;b.value=value;b.disabled=!n;boxes.push(b);l.append(b,el('span',0,label),el('span',0,n));f.append(l)}
+ if(key==='assistance')f.append(el('p','meta','Learning tags include all comparison-eligible evaluations in the evidence map. The survey’s primary analysis applies additional requirements concerning assessment assistance. It uses only the tests taken without the system.'));
+ $('#facets').append(d)}
+const picked=()=>facets.map(([k,,,g])=>[k,g,boxes.filter(b=>b.name===k&&b.checked).map(b=>b.value)]);
+function read(){const p=new URLSearchParams(location.hash.slice(1));$('#q').value=p.get('q')||'';for(const b of boxes){b.checked=p.getAll(b.name).includes(b.value);if(b.checked)b.closest('details').open=true}}
+function save(){const p=new URLSearchParams(),q=$('#q').value.trim();if(q)p.set('q',q);for(const b of boxes)if(b.checked)p.append(b.name,b.value);const h=p.toString();try{history.replaceState(null,'',h?'#'+h:location.pathname+location.search)}catch{location.hash=h}}
+function card(i){const li=el('li'),a=el('a',0,i.t+(i.n&&!i.t.toLowerCase().includes(i.n.toLowerCase())?' ('+i.n+')':'')),m=el('div','meta',[i.v,i.y].filter(Boolean).join(' • ')),t=el('div');a.href=i.u;a.target='_blank';a.rel='noopener noreferrer';
+ const add=(c,x)=>t.append(el('span','b '+c,x));for(const x of i.p)if(x!=='enabling')add('topic',topic[x]);if(i.f!=null&&!i.p.includes(D.twins[i.f]))add('method',D.functions[i.f]);for(const k of i.k||[])add('resource',D.kinds[k]);if(i.s==='enabling')add('scope','Enabling');
+ for(const [k,v] of Object.entries(i.e||{})){const b=el('span','b evidence',k+' · '+D.evidence[k]);t.append(b,el('span','meta',[...v,...(k==='L'?[D.assistance[i.h]]:[])].join(', ')+' '))}
+ li.append(a,m,t);if(i.w)li.append(el('p',0,i.w));for(const [n,u] of i.l||[]){const x=el('a',0,n);x.href=u;x.target='_blank';x.rel='noopener noreferrer';li.append(x,' ')}return li}
+function show(){const words=$('#q').value.trim().toLowerCase().split(/\s+/),on=picked().filter(x=>x[2].length);
+ const r=D.items.filter(i=>{const text=[i.t,i.n,i.v].join(' ').toLowerCase();return words.every(w=>text.includes(w))&&on.every(([,g,v])=>g(i).some(x=>v.includes(x)))});
+ $('#list').replaceChildren(...r.map(card));$('#count').textContent=r.length+' of '+D.items.length+' entries'+(r.length?'':'. Remove a filter or try a shorter search.')}
+const update=()=>{save();show();$('#shared').textContent=''};
+form.addEventListener('input',update);form.addEventListener('submit',e=>e.preventDefault());form.addEventListener('reset',()=>setTimeout(update));addEventListener('hashchange',()=>{read();show()});
+$('#share').onclick=async()=>{try{await navigator.clipboard.writeText(location.href);$('#shared').textContent='Link copied.'}catch{$('#shared').textContent='Copy the address from your browser.'}};
+read();show();
+</script></html>

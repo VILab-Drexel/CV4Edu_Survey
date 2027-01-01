@@ -1,0 +1,45 @@
+id	tag	question	test_types	assistance	locator	source_url	reviewed_on	approved
+arxiv:2509.18020	V	Do experts judge the output suitable for instruction?	Expert judgment		Table D1	https://arxiv.org/abs/2612.49915	2026-12-31	survey
+arxiv:2511.20660	L	How did learners perform after using the system?	Immediate test; Complete system	unclear	Table D2	https://arxiv.org/abs/2612.49915	2026-12-31	survey
+arxiv:2512.21796	L	How did learners perform after using the system?	Immediate test; Complete system	unclear	Table D2	https://arxiv.org/abs/2612.49915	2026-12-31	survey
+arxiv:2602.09904	V	Do errors differ across learner groups or kinds of work?	Group differences		Table D1	https://arxiv.org/abs/2612.49915	2026-12-31	survey
+arxiv:2604.05266	L	How did learners perform after using the system?	Immediate test; Complete system	unclear	Table D2	https://arxiv.org/abs/2612.49915	2026-12-31	survey
+doi:10.1001/jamapediatrics.2019.0285	L	How did learners perform after using the system?	Immediate test; Complete system	procedure	Table D2	https://arxiv.org/abs/2612.49915	2026-12-31	survey
+doi:10.1002/tea.21773	V	Does something unrelated to the target affect the result?	Irrelevant influences		Table D1	https://arxiv.org/abs/2612.49915	2026-12-31	survey
+doi:10.1007/978-3-031-36272-9_9	V	Do the system's estimates relate to a separate measure?	Independent measure		Table D1	https://arxiv.org/abs/2612.49915	2026-12-31	survey
+doi:10.1007/978-3-031-71533-4_26	V	Do the system's estimates relate to a separate measure?	Independent measure		Table D1	https://arxiv.org/abs/2612.49915	2026-12-31	survey
+doi:10.1007/978-3-032-29755-6_33	V	Do errors differ across learner groups or kinds of work?	Group differences; Expert judgment		Table D1	https://arxiv.org/abs/2612.49915	2026-12-31	survey
+doi:10.1007/s10209-023-01017-7	V	Do errors differ across learner groups or kinds of work?	Group differences		Table D1	https://arxiv.org/abs/2612.49915	2026-12-31	survey
+doi:10.1007/s10956-023-10042-3	V	Do errors differ across learner groups or kinds of work?	Group differences		Table D1	https://arxiv.org/abs/2612.49915	2026-12-31	survey
+doi:10.1007/s11257-019-09228-5	V	Do the system's estimates relate to a separate measure?	Independent measure		Table D1	https://arxiv.org/abs/2612.49915	2026-12-31	survey
+doi:10.1007/s11257-021-09290-y	V	Does something unrelated to the target affect the result?	Irrelevant influences		Table D1	https://arxiv.org/abs/2612.49915	2026-12-31	survey
+doi:10.1007/s11423-025-10452-7	L	How did learners perform after using the system?	Immediate test; Complete system	unclear	Table D2	https://arxiv.org/abs/2612.49915	2026-12-31	survey
+doi:10.1007/s11548-022-02559-6	V	Do scores separate groups known to differ in skill?	Known groups		Table D1	https://arxiv.org/abs/2612.49915	2026-12-31	survey
+doi:10.1016/j.cviu.2026.104646	L	How did learners perform after using the system?	Immediate test; Complete system	procedure	Table D2	https://arxiv.org/abs/2612.49915	2026-12-31	survey
+doi:10.1016/j.isci.2026.117915	L	How did learners perform after using the system?	Immediate test; Delayed test; Complete system	procedure	Table D2	https://arxiv.org/abs/2612.49915	2026-12-31	survey
+doi:10.1016/j.isci.2026.117915	V	Does something unrelated to the target affect the result?	Irrelevant influences		Table D1	https://arxiv.org/abs/2612.49915	2026-12-31	survey
+doi:10.1038/s41746-023-00766-2	V	Do errors differ across learner groups or kinds of work?	Group differences		Table D1	https://arxiv.org/abs/2612.49915	2026-12-31	survey
+doi:10.1109/access.2025.3572105	L	How did learners perform after using the system?	Immediate test; Complete system	unclear	Table D2	https://arxiv.org/abs/2612.49915	2026-12-31	survey
+doi:10.1109/cvpr52734.2025.01268	V	Do experts judge the output suitable for instruction?	Expert judgment		Table D1	https://arxiv.org/abs/2612.49915	2026-12-31	survey
+doi:10.1109/icfhr2020.2020.00054	V	Does something unrelated to the target affect the result?	Irrelevant influences		Table D1	https://arxiv.org/abs/2612.49915	2026-12-31	survey
+doi:10.1109/smc58881.2025.11342771	V	Do experts judge the output suitable for instruction?	Expert judgment		Table D1	https://arxiv.org/abs/2612.49915	2026-12-31	survey
+doi:10.1109/tlt.2025.3562298	V	Do the system's estimates relate to a separate measure?	Independent measure		Table D1	https://arxiv.org/abs/2612.49915	2026-12-31	survey
+doi:10.1117/12.3100049	V	Do errors differ across learner groups or kinds of work?	Group differences		Table D1	https://arxiv.org/abs/2612.49915	2026-12-31	survey
+doi:10.1145/3411764.3445269	L	How did learners perform after using the system?	Immediate test; Delayed test; Visual function isolated	procedure	Table D2	https://arxiv.org/abs/2612.49915	2026-12-31	survey
+doi:10.1145/3411764.3445269	V	Do the system's estimates relate to a separate measure?	Independent measure		Table D1	https://arxiv.org/abs/2612.49915	2026-12-31	survey
+doi:10.1145/3517428.3544805	V	Do experts judge the output suitable for instruction?	Expert judgment		Table D1	https://arxiv.org/abs/2612.49915	2026-12-31	survey
+doi:10.1145/3706468.3706480	V	Does something unrelated to the target affect the result?	Irrelevant influences		Table D1	https://arxiv.org/abs/2612.49915	2026-12-31	survey
+doi:10.1145/3770855.3818323	V	Do experts judge the output suitable for instruction?	Expert judgment		Table D1	https://arxiv.org/abs/2612.49915	2026-12-31	survey
+doi:10.1145/3772318.3790774	V	Do errors differ across learner groups or kinds of work?	Group differences		Table D1	https://arxiv.org/abs/2612.49915	2026-12-31	survey
+doi:10.1177/00131644221098021	V	Do errors differ across learner groups or kinds of work?	Group differences		Table D1	https://arxiv.org/abs/2612.49915	2026-12-31	survey
+doi:10.18653/2026.emnlp-main.1096	V	Do experts judge the output suitable for instruction?	Expert judgment		Table D1	https://arxiv.org/abs/2612.49915	2026-12-31	survey
+doi:10.18653/v1/2025.acl-long.1338	V	Do experts judge the output suitable for instruction?	Expert judgment		Table D1	https://arxiv.org/abs/2612.49915	2026-12-31	survey
+doi:10.18653/v1/2026.bea-1.5	V	Do errors differ across learner groups or kinds of work?	Group differences		Table D1	https://arxiv.org/abs/2612.49915	2026-12-31	survey
+doi:10.19173/irrodl.v25i3.7815	L	How did learners perform after using the system?	Immediate test; Complete system	unclear	Table D2	https://arxiv.org/abs/2612.49915	2026-12-31	survey
+doi:10.2196/37604	L	How did learners perform after using the system?	Immediate test; Visual function isolated	unclear	Table D2	https://arxiv.org/abs/2612.49915	2026-12-31	survey
+doi:10.31893/multiscience.2025546	L	How did learners perform after using the system?	Immediate test; Complete system	unclear	Table D2	https://arxiv.org/abs/2612.49915	2026-12-31	survey
+doi:10.3389/feduc.2026.1948818	V	Do experts judge the output suitable for instruction?	Expert judgment		Table D1	https://arxiv.org/abs/2612.49915	2026-12-31	survey
+doi:10.3390/s26237545	V	Do the system's estimates relate to a separate measure?	Independent measure		Table D1	https://arxiv.org/abs/2612.49915	2026-12-31	survey
+doi:10.3758/s13428-022-02040-x	V	Do the system's estimates relate to a separate measure?	Independent measure; Group differences		Table D1	https://arxiv.org/abs/2612.49915	2026-12-31	survey
+doi:10.52202/085713-2774	V	Do experts judge the output suitable for instruction?	Expert judgment		Table D1	https://arxiv.org/abs/2612.49915	2026-12-31	survey
+doi:10.5281/zenodo.8115645	V	Does something unrelated to the target affect the result?	Irrelevant influences		Table D1	https://arxiv.org/abs/2612.49915	2026-12-31	survey

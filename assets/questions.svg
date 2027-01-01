@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="157" viewBox="0 0 960 157">
+<title>Three questions for educational vision</title>
+<rect width="960" height="157" rx="14" fill="#07294D"/>
+<path d="M320 23v111M640 23v111" stroke="#4A6A8C"/>
+<g font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="bold" letter-spacing="1.6">
+<text x="24" y="41" fill="#FFC600">01   CAPABILITY</text>
+<text x="344" y="41" fill="#FFC600">02   VALIDITY</text>
+<text x="664" y="41" fill="#FFC600">03   LEARNING</text>
+</g>
+<g font-family="DejaVu Sans,Arial,sans-serif" fill="white" font-size="22">
+<text x="24" y="83">What can the model<tspan x="24" dy="30">recognize?</tspan></text>
+<text x="344" y="83">What does its output<tspan x="344" dy="30">justify?</tspan></text>
+<text x="664" y="83">What can the learner<tspan x="664" dy="30">do later?</tspan></text>
+</g></svg>
