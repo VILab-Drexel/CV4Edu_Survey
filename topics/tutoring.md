@@ -7,7 +7,7 @@ Hints, interactive feedback and tutoring agents.
 
 **36 entries**
 
-[2026 (10)](#2026) · [2025 (10)](#2025) · [2024 (3)](#2024) · [2023 (5)](#2023) · [2022 (2)](#2022) · [2021 (3)](#2021) · [2020 (1)](#2020) · [2018 (1)](#2018) · [Undated (1)](#undated)
+[2026 (10)](#2026) · [2025 (9)](#2025) · [2024 (4)](#2024) · [2023 (5)](#2023) · [2022 (2)](#2022) · [2021 (3)](#2021) · [2020 (1)](#2020) · [2018 (1)](#2018) · [Undated (1)](#undated)
 
 ## 2026
 
@@ -53,14 +53,14 @@ Hints, interactive feedback and tutoring agents.
   [![Feedback](../assets/tags/feedback.svg)](../papers/feedback.md#content)
 - [MindScratch: A Visual Programming Support Tool for Classroom Learning Based on Multimodal Generative AI](<https://doi.org/10.1080/10447318.2025.2475991>) • 2025  
   [![Feedback](../assets/tags/feedback.svg)](../papers/feedback.md#classroom)
-- [Multi-Modal Self-Supervised Learning for Surgical Feedback Effectiveness Assessment](<https://proceedings.mlr.press/v259/gupta25a.html>) • 2025  
-  [![Skills](../assets/tags/topic-embodied-skills.svg)](../topics/embodied-skills.md)
 - [Providing Automated Feedback on Formative Science Assessments: Uses of Multimodal Large Language Models](<https://doi.org/10.1145/3706468.3706480>) • 2025  
   [![Student work](../assets/tags/topic-student-work.svg)](../topics/student-work.md) [![V · Validity](../assets/tags/evidence-v.svg)](../evidence/README.md#v)
 
 ## 2024
 
 - [avaTTAR: Table Tennis Stroke Training with Embodied and Detached Visualization in Augmented Reality](<https://doi.org/10.1145/3654777.3676400>) • 2024  
+  [![Skills](../assets/tags/topic-embodied-skills.svg)](../topics/embodied-skills.md)
+- [Multi-Modal Self-Supervised Learning for Surgical Feedback Effectiveness Assessment](<https://proceedings.mlr.press/v259/gupta25a.html>) • ML4H • 2024  
   [![Skills](../assets/tags/topic-embodied-skills.svg)](../topics/embodied-skills.md)
 - [SIGMA: An Open-Source Interactive System for Mixed-Reality Task Assistance Research – Extended Abstract](<https://doi.org/10.1109/VRW62533.2024.00241>) • 2024  
   [![Skills](../assets/tags/topic-embodied-skills.svg)](../topics/embodied-skills.md)

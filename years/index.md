@@ -5,14 +5,14 @@
 
 The year is the edition the survey cites, or the preprint year when there is no edition. A journal volume or proceedings can carry a later year than the first public version.
 
-19 survey papers show their conference or preprint year here. The [survey map](../survey/README.md) keeps the year the survey cites.
+20 survey papers show their conference or preprint year here. The [survey map](../survey/README.md) keeps the year the survey cites.
 
 | Year | Papers |
 |---|---:|
 | [2027](2027.md) | 1 |
 | [2026](2026.md) | 90 |
-| [2025](2025.md) | 84 |
-| [2024](2024.md) | 56 |
+| [2025](2025.md) | 83 |
+| [2024](2024.md) | 57 |
 | [2023](2023.md) | 34 |
 | [2022](2022.md) | 27 |
 | [2021](2021.md) | 21 |

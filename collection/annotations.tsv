@@ -6,7 +6,7 @@ arxiv:2310.16267		Student Classroom Behavior Detection based on Spatio-Temporal 
 arxiv:2311.10343													learner-attention									
 arxiv:2409.16923											education											
 arxiv:2410.12337										dataset	education									https://ivipclab.github.io/publication_ARIC/ARIC		
-arxiv:2504.00843		Benchmarking Large Language Models for Diagnosing Students' Cognitive Skills from Handwritten Math Work	MathCog		2025		2025-04-01			dataset; benchmark												https://arxiv.org/abs/2504.00843
+arxiv:2504.00843		Benchmarking Large Language Models for Diagnosing Students' Cognitive Skills from Handwritten Math Work	MathCog		2025	arXiv preprint, accepted to LAK 2027	2025-04-01			dataset; benchmark												https://juhokim.com/publications
 arxiv:2506.01676										benchmark	enabling										https://github.com/lichongod/K12Vista	
 arxiv:2506.11774										dataset												
 arxiv:2507.01431											education											
@@ -226,7 +226,7 @@ doi:10.52202/085713-2774											education
 doi:10.52202/085713-5359											enabling											
 doi:10.5281/zenodo.15870187											education		classroom-interaction	teacher-support								
 url:cmp.felk.cvut.cz/cvww2026/assets/pdfs/CVWW2026-45-final.pdf											education											
-url:cv4edu.github.io											education											
+url:cv4edu.github.io						CV4Edu 2026 workshop, non-archival abstract					education											https://cv4edu.github.io/
 url:cv4edu.github.io/posters/VLM_Engagement_Poster.pdf											education		learner-attention	classroom-interaction								
 url:datasets-benchmarks-proceedings.neurips.cc/paper_files/paper/2021/hash/d3d9446802a44259755d38e6d163e820-Abstract-round2.html										benchmark	enabling											
 url:icml2026-f2s-workshop.github.io/F2S_papers/poster/8_EduStory_A_Unified_Framework.pdf											education											
@@ -235,6 +235,7 @@ url:openaccess.thecvf.com/content/CVPR2026/html/Wu_SkillSight_Efficient_First-Pe
 url:openaccess.thecvf.com/content_cvpr_2018_workshops/w47/html/Sumer_Teachers_Perception_in_CVPR_2018_paper.html											education		classroom-interaction	teacher-support								
 url:proceedings.iclr.cc/paper_files/paper/2024/hash/663bce02a0050c4a11f1eb8a7f1429d3-Abstract-Conference.html										benchmark	enabling											
 url:proceedings.iclr.cc/paper_files/paper/2026/hash/65ccdfe02045fa0b823c5fa7ffd56b66-Abstract-Conference.html										benchmark	education											
+url:proceedings.mlr.press/v259/gupta25a.html					2024	ML4H																https://proceedings.mlr.press/v259/
 url:proceedings.mlr.press/v297/nasriddinov26a.html					2025	ML4H					education											https://proceedings.mlr.press/v297/nasriddinov26a.html
 url:solaresearch.org/wp-content/uploads/2025/02/LAK25_CompanionProceedings-Final.pdf											education											
 url:waica2026.worldaic.com.cn/program/accepted-paper-list-main-conference										benchmark	enabling											

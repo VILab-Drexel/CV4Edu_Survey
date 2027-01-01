@@ -7,7 +7,7 @@ Sports, surgery, exercise and other procedural practice.
 
 **86 entries**
 
-[2027 (1)](#2027) · [2026 (15)](#2026) · [2025 (17)](#2025) · [2024 (16)](#2024) · [2023 (10)](#2023) · [2022 (10)](#2022) · [2021 (8)](#2021) · [2020 (2)](#2020) · [2019 (5)](#2019) · [2018 (1)](#2018) · [Undated (1)](#undated)
+[2027 (1)](#2027) · [2026 (15)](#2026) · [2025 (16)](#2025) · [2024 (17)](#2024) · [2023 (10)](#2023) · [2022 (10)](#2022) · [2021 (8)](#2021) · [2020 (2)](#2020) · [2019 (5)](#2019) · [2018 (1)](#2018) · [Undated (1)](#undated)
 
 ## 2027
 
@@ -77,8 +77,6 @@ Sports, surgery, exercise and other procedural practice.
   [![Perception](../assets/tags/perception.svg)](../papers/perception.md#skills) [![L · Learning](../assets/tags/evidence-l.svg)](../evidence/README.md#l)
 - [Learning Skill-Attributes for Transferable Assessment in Video](<https://doi.org/10.52202/085713-5359>) • 2025  
   [![Assessment](../assets/tags/topic-assessment.svg)](../topics/assessment.md) [![Enabling](../assets/tags/scope-enabling.svg)](../topics/index.md#source-type)
-- [Multi-Modal Self-Supervised Learning for Surgical Feedback Effectiveness Assessment](<https://proceedings.mlr.press/v259/gupta25a.html>) • 2025  
-  [![Tutoring](../assets/tags/topic-tutoring.svg)](../topics/tutoring.md)
 - [PhysLab: A Benchmark Dataset for Multi-Granularity Visual Parsing of Physics Experiments](<https://doi.org/10.1145/3746027.3758221>) • 2025  
   [![Perception](../assets/tags/perception.svg)](../papers/perception.md#skills) [![Dataset](../assets/tags/kind-dataset.svg)](../resources/datasets.md) [Data](<https://github.com/ZMH-SDUST/PhysLab>)
 - [Real-Time Feedback and Benchmark Dataset for Isometric Pose Evaluation](<https://arxiv.org/abs/2506.11774>) • 2025  
@@ -114,6 +112,8 @@ Sports, surgery, exercise and other procedural practice.
   [![Assessment](../assets/tags/topic-assessment.svg)](../topics/assessment.md) [![Dataset](../assets/tags/kind-dataset.svg)](../resources/datasets.md) [![Enabling](../assets/tags/scope-enabling.svg)](../topics/index.md#source-type) [Data](<https://github.com/PKU-ICST-MIPL/FineParser_CVPR2024>)
 - [IndustReal: A Dataset for Procedure Step Recognition Handling Execution Errors in Egocentric Videos in an Industrial-Like Setting](<https://doi.org/10.1109/wacv57701.2024.00431>) • 2024  
   [![Perception](../assets/tags/perception.svg)](../papers/perception.md#skills) [![Dataset](../assets/tags/kind-dataset.svg)](../resources/datasets.md) [![Benchmark](../assets/tags/kind-benchmark.svg)](../resources/benchmarks.md) [![Enabling](../assets/tags/scope-enabling.svg)](../topics/index.md#source-type) [Data](<https://github.com/TimSchoonbeek/IndustReal>)
+- [Multi-Modal Self-Supervised Learning for Surgical Feedback Effectiveness Assessment](<https://proceedings.mlr.press/v259/gupta25a.html>) • ML4H • 2024  
+  [![Tutoring](../assets/tags/topic-tutoring.svg)](../topics/tutoring.md)
 - [Narrative Action Evaluation with Prompt-Guided Multimodal Interaction](<https://doi.org/10.1109/cvpr52733.2024.01744>) • 2024  
   [![Assessment](../assets/tags/topic-assessment.svg)](../topics/assessment.md) [![Enabling](../assets/tags/scope-enabling.svg)](../topics/index.md#source-type)
 - [PREGO: Online Mistake Detection in PRocedural EGOcentric Videos](<https://doi.org/10.1109/cvpr52733.2024.01749>) • 2024  

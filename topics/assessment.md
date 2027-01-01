@@ -91,7 +91,7 @@ Scoring and diagnosing learner work, and evaluating teaching.
   [![Skills](../assets/tags/topic-embodied-skills.svg)](../topics/embodied-skills.md) [![Dataset](../assets/tags/kind-dataset.svg)](../resources/datasets.md)
 - [Automated Grading of Students' Handwritten Graphs: A Comparison of Meta-Learning and Vision-Large Language Models](<https://arxiv.org/abs/2507.03056>) • 2025  
   [![Student work](../assets/tags/topic-student-work.svg)](../topics/student-work.md)
-- [Benchmarking Large Language Models for Diagnosing Students' Cognitive Skills from Handwritten Math Work](<https://arxiv.org/abs/2504.00843>) (MathCog) • 2025  
+- [Benchmarking Large Language Models for Diagnosing Students' Cognitive Skills from Handwritten Math Work](<https://arxiv.org/abs/2504.00843>) (MathCog) • arXiv preprint, accepted to LAK 2027 • 2025  
   [![Student work](../assets/tags/topic-student-work.svg)](../topics/student-work.md) [![Dataset](../assets/tags/kind-dataset.svg)](../resources/datasets.md) [![Benchmark](../assets/tags/kind-benchmark.svg)](../resources/benchmarks.md)
 - [CADuBoost: Enhancing Education in Mechanical 3D CAD Modeling Through Automated Grading and Feedback System](<https://doi.org/10.1002/cae.70096>) • 2025  
   [![Student work](../assets/tags/topic-student-work.svg)](../topics/student-work.md)

@@ -59,7 +59,7 @@ Papers that introduce a dataset. Editors read the abstract, or the title where n
   [![Student work](../assets/tags/topic-student-work.svg)](../topics/student-work.md) [![Assessment](../assets/tags/topic-assessment.svg)](../topics/assessment.md)
 - [ArtMentor: AI-Assisted Evaluation of Artworks to Explore Multimodal Large Language Models Capabilities](<https://doi.org/10.1145/3706598.3713274>) • 2025  
   [![Student work](../assets/tags/topic-student-work.svg)](../topics/student-work.md) [![Assessment](../assets/tags/topic-assessment.svg)](../topics/assessment.md) [Project](<https://artmentor.github.io/>)
-- [Benchmarking Large Language Models for Diagnosing Students' Cognitive Skills from Handwritten Math Work](<https://arxiv.org/abs/2504.00843>) (MathCog) • 2025  
+- [Benchmarking Large Language Models for Diagnosing Students' Cognitive Skills from Handwritten Math Work](<https://arxiv.org/abs/2504.00843>) (MathCog) • arXiv preprint, accepted to LAK 2027 • 2025  
   [![Student work](../assets/tags/topic-student-work.svg)](../topics/student-work.md) [![Assessment](../assets/tags/topic-assessment.svg)](../topics/assessment.md) [![Benchmark](../assets/tags/kind-benchmark.svg)](../resources/benchmarks.md)
 - [DrawEduMath: Evaluating Vision Language Models with Expert-Annotated Students' Hand-Drawn Math Images](<https://doi.org/10.18653/v1/2025.naacl-long.352>) • 2025  
   [![Student work](../assets/tags/topic-student-work.svg)](../topics/student-work.md) [![Assessment](../assets/tags/topic-assessment.svg)](../topics/assessment.md)

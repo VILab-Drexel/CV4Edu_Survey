@@ -57,7 +57,7 @@ The collection builds on our survey, [Computer Vision for Education in the Era o
 
 Topic counts include papers, tools and guides. An entry may appear under several topics, and collection totals count each entry once.
 
-**By year:** [2027 editions](years/2027.md) (1) · [2026](years/2026.md) (90) · [2025](years/2025.md) (84) · [2024](years/2024.md) (56) · [All years](years/index.md)  
+**By year:** [2027 editions](years/2027.md) (1) · [2026](years/2026.md) (90) · [2025](years/2025.md) (83) · [2024](years/2024.md) (57) · [All years](years/index.md)  
 Conference papers use the year of the event, journal papers the year of the volume, and preprints the year of first release.
 <!-- /build:topics -->
 

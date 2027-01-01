@@ -325,11 +325,11 @@ class Revision(unittest.TestCase):
 
     def test_browsing_uses_the_public_year(self):
         moved = [i for i in self.c.works if i['snapshot'] and i['snapshot']['year'] != i['year']]
-        self.assertEqual(len(moved), 19)
+        self.assertEqual(len(moved), 20)
         self.assertEqual({(i['snapshot']['year'], i['year'], i['venue']) for i in moved}, {
-            ('2027', '2026', 'AIED'), ('2027', '2026', 'ICICT'), ('2027', '2025', ''), ('2025', '2023', ''),
+            ('2027', '2026', 'AIED'), ('2027', '2026', 'ICICT'), ('2027', '2025', 'arXiv preprint, accepted to LAK 2027'), ('2025', '2023', ''),
             ('2025', '2024', 'ICPR'), ('2025', '2024', 'ECCV'), ('2025', '2024', 'SAB'), ('2025', '2024', 'APWeb-WAIM Workshops'),
-            ('2026', '2025', 'ML4H'), ('2026', '2025', 'HAIC'), ('2026', '2025', 'CVML'), ('2026', '2025', 'ICMV'), ('2023', '2022', 'ACCV')})
+            ('2025', '2024', 'ML4H'), ('2026', '2025', 'ML4H'), ('2026', '2025', 'HAIC'), ('2026', '2025', 'CVML'), ('2026', '2025', 'ICMV'), ('2023', '2022', 'ACCV')})
 
     def test_scope_is_never_assumed(self):
         data = json.loads(re.search(r'id="data">(.*?)</script>', build.render(self.c, ROOT)['docs/index.html'], re.S)[1])

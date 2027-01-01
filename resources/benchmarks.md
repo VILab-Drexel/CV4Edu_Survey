@@ -37,7 +37,7 @@ Papers that introduce a benchmark, chosen in the same way as the [datasets](data
   [![Student work](../assets/tags/topic-student-work.svg)](../topics/student-work.md) [![Assessment](../assets/tags/topic-assessment.svg)](../topics/assessment.md) [Data](<https://github.com/yuhangsu82/SketchJudge>)
 - [Towards Fully Automated Exam Grading: Fairness-Aware Recognition of Handwritten Answers with Foundation Models](<https://arxiv.org/abs/2606.11477>) • 2026  
   [![Student work](../assets/tags/topic-student-work.svg)](../topics/student-work.md) [![Assessment](../assets/tags/topic-assessment.svg)](../topics/assessment.md)
-- [Benchmarking Large Language Models for Diagnosing Students' Cognitive Skills from Handwritten Math Work](<https://arxiv.org/abs/2504.00843>) (MathCog) • 2025  
+- [Benchmarking Large Language Models for Diagnosing Students' Cognitive Skills from Handwritten Math Work](<https://arxiv.org/abs/2504.00843>) (MathCog) • arXiv preprint, accepted to LAK 2027 • 2025  
   [![Student work](../assets/tags/topic-student-work.svg)](../topics/student-work.md) [![Assessment](../assets/tags/topic-assessment.svg)](../topics/assessment.md) [![Dataset](../assets/tags/kind-dataset.svg)](../resources/datasets.md)
 - [Can Vision-Language Models Evaluate Handwritten Math?](<https://doi.org/10.18653/v1/2025.acl-long.720>) (FERMAT) • 2025  
   [![Student work](../assets/tags/topic-student-work.svg)](../topics/student-work.md) [![Assessment](../assets/tags/topic-assessment.svg)](../topics/assessment.md)
