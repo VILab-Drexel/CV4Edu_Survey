@@ -6,7 +6,7 @@ CV4Edu is a curated collection of papers, datasets, benchmarks, models, and tool
 
 The collection builds on our survey, [Computer Vision for Education in the Era of Multimodal Foundation Models](https://arxiv.org/abs/2612.49915), and follows new research across computer vision, AI, and education.
 
-**[Paper](https://arxiv.org/abs/2612.49915)** · **[Project page](https://vilab-group.com/project/cv4edu/)** · **[Research dataset](https://doi.org/10.5281/zenodo.25844234)** (restricted access) · **[Interactive explorer](https://vilab-drexel.github.io/CV4Edu_Survey/)**
+**[Paper](https://arxiv.org/abs/2612.49915)** · **[Project page](https://vilab-group.com/project/cv4edu/)** · **[Interactive explorer](https://vilab-drexel.github.io/CV4Edu_Survey/)**
 
 [Topics](topics/index.md) · [Years](years/index.md) · [Datasets](resources/datasets.md) · [Benchmarks](resources/benchmarks.md) · [Tools](resources/tools.md) · [Evidence guide](evidence/README.md) · [Suggest a paper](CONTRIBUTING.md)
 
